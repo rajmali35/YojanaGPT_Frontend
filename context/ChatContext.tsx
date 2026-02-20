@@ -84,6 +84,7 @@ export const ChatProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     }
   }
 
+  
   const selectChat = (chatId: string) => {
     const chat = chatHistory.find(c => c.id === chatId)
     if (chat) {
